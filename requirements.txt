@@ -23,7 +23,7 @@ certifi==2023.11.17
     # via
     #   kubernetes
     #   requests
-cffi==1.16.0
+cffi==2.0.0
     # via cryptography
 cfgv==3.4.0
     # via pre-commit
@@ -35,7 +35,7 @@ click==8.1.7
     #   molecule
 click-help-colors==0.9.4
     # via molecule
-cryptography==41.0.7
+cryptography==46.0.7
     # via ansible-core
 distlib==0.3.8
     # via virtualenv
